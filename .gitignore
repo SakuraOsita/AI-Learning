@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Model checkpoints
+*.pt
+*.pth
+*.safetensors
+
+# Datasets
+data/
